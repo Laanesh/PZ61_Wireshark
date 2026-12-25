@@ -1,8 +1,0 @@
-{
-  "name": "dup04-variant-18",
-  "private": true,
-  "version": "1.0.0",
-  "scripts": {
-    "start": "node server.js"
-  }
-}
